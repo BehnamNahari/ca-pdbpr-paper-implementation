@@ -1,6 +1,5 @@
 # CA-PDBPR Paper Implementation
 
-**Suggested GitHub repository:** `ca-pdbpr-paper-implementation`
 
 This repository implements the CA-PDBPR point-of-interest (POI) recommendation
 method from:
