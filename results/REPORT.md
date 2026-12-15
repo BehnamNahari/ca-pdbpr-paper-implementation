@@ -188,12 +188,12 @@ Paper (Fig. 6, read off the plot): training loss about 73000 -> 9500, test loss 
 
 | Model | training records | fit time (s) | neighbours of the acting user (mean per record) | linear fit |
 |---|---|---|---|---|
-| CA-PDBPR | 10000 | 49.1 | 99 | 4.81 s per 1,000 records, R² = 0.9917 |
-| CA-PDBPR | 20000 | 81.4 | 140 | 4.81 s per 1,000 records, R² = 0.9917 |
-| CA-PDBPR | 40000 | 152.3 | 215 | 4.81 s per 1,000 records, R² = 0.9917 |
-| CA-PDBPR | 60000 | 274.9 | 275 | 4.81 s per 1,000 records, R² = 0.9917 |
-| CA-PDBPR | 80000 | 365.6 | 334 | 4.81 s per 1,000 records, R² = 0.9917 |
-| CA-PDBPR | 93393 | 446.5 | 369 | 4.81 s per 1,000 records, R² = 0.9917 |
+| CA-PDBPR | 10000 | 38.1 | 99 | 4.43 s per 1,000 records, R² = 0.9879 |
+| CA-PDBPR | 20000 | 64.1 | 140 | 4.43 s per 1,000 records, R² = 0.9879 |
+| CA-PDBPR | 40000 | 134.9 | 215 | 4.43 s per 1,000 records, R² = 0.9879 |
+| CA-PDBPR | 60000 | 225.2 | 275 | 4.43 s per 1,000 records, R² = 0.9879 |
+| CA-PDBPR | 80000 | 325.7 | 334 | 4.43 s per 1,000 records, R² = 0.9879 |
+| CA-PDBPR | 93393 | 409.1 | 369 | 4.43 s per 1,000 records, R² = 0.9879 |
 
-Environment: x86_64, 8 logical CPUs; the kernel uses one core.
+Environment: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel, 4 logical CPUs; the kernel uses one core.
 

@@ -1,3 +1,0 @@
-[table5 1/2    413s] CA-PDBPR-literal SanFrancisco  seed=0  | P@5=0.0172 R@5=0.0653 P@10=0.0097 R@10=0.0716 MAP=0.0584 MRR=0.0747 fit=406s
-[table5 2/2    699s] PDBPR-literal SanFrancisco  seed=0  | P@5=0.0172 R@5=0.0642 P@10=0.0101 R@10=0.0731 MAP=0.0583 MRR=0.0743 fit=279s
-saved results/table5_sf_literal.json

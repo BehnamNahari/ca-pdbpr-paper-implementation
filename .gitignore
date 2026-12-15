@@ -30,5 +30,8 @@ Desktop.ini
 /upstream/
 
 
+# Runtime logs are reproducible; keep paper result JSON, reports, and plots.
+/results/logs/
+
 # Local copy of the publisher-hosted paper
 /CA-PDBPR.pdf
