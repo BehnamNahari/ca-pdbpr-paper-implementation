@@ -1,0 +1,7 @@
+[table5 1/6    528s] CA-PDBPR   SanFrancisco  seed=0  | P@5=0.0231 R@5=0.0731 P@10=0.0174 R@10=0.1034 MAP=0.0502 MRR=0.0696 fit=518s
+[table5 2/6   1010s] CA-PDBPR   SanFrancisco  seed=1  | P@5=0.0231 R@5=0.0706 P@10=0.0178 R@10=0.1040 MAP=0.0495 MRR=0.0719 fit=473s
+[table5 3/6   1496s] CA-PDBPR   SanFrancisco  seed=2  | P@5=0.0234 R@5=0.0749 P@10=0.0178 R@10=0.1064 MAP=0.0506 MRR=0.0727 fit=478s
+[table5 4/6   1818s] PDBPR      SanFrancisco  seed=0  | P@5=0.0188 R@5=0.0562 P@10=0.0146 R@10=0.0852 MAP=0.0314 MRR=0.0491 fit=314s
+[table5 5/6   2136s] PDBPR      SanFrancisco  seed=1  | P@5=0.0192 R@5=0.0591 P@10=0.0151 R@10=0.0879 MAP=0.0395 MRR=0.0572 fit=310s
+[table5 6/6   2455s] PDBPR      SanFrancisco  seed=2  | P@5=0.0189 R@5=0.0595 P@10=0.0143 R@10=0.0880 MAP=0.0348 MRR=0.0523 fit=312s
+saved results/table5_sf.json

@@ -29,8 +29,6 @@ Desktop.ini
 # Downloaded upstream repository and dataset files
 /upstream/
 
-# Generated experiment outputs (kept locally, not committed)
-/results/
 
 # Local copy of the publisher-hosted paper
 /CA-PDBPR.pdf

@@ -1,0 +1,74 @@
+{
+ "experiment": "fig7_training_time",
+ "city": "SanFrancisco",
+ "environment": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "machine": "x86_64",
+  "cpus": 8,
+  "time": "2026-11-15 21:55:54"
+ },
+ "overrides": {},
+ "points": [
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 10000,
+   "fit_seconds": 49.13667577691376,
+   "hparams": {},
+   "mean_neighbours": 59.77499077831059,
+   "mean_neighbours_per_record": 98.7525
+  },
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 20000,
+   "fit_seconds": 81.42302065901458,
+   "hparams": {},
+   "mean_neighbours": 120.7779417189229,
+   "mean_neighbours_per_record": 140.352
+  },
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 40000,
+   "fit_seconds": 152.25755740702152,
+   "hparams": {},
+   "mean_neighbours": 209.15492438214682,
+   "mean_neighbours_per_record": 215.083
+  },
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 60000,
+   "fit_seconds": 274.8778392840177,
+   "hparams": {},
+   "mean_neighbours": 276.2866101069716,
+   "mean_neighbours_per_record": 274.5541166666667
+  },
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 80000,
+   "fit_seconds": 365.64937129430473,
+   "hparams": {},
+   "mean_neighbours": 338.0147547030616,
+   "mean_neighbours_per_record": 333.598025
+  },
+  {
+   "model": "CA-PDBPR",
+   "dataset": "SanFrancisco",
+   "seed": 0,
+   "n_train": 93393,
+   "fit_seconds": 446.46786198578775,
+   "hparams": {},
+   "mean_neighbours": 369.06307635558835,
+   "mean_neighbours_per_record": 368.9334639641087
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+[fig7] CA-PDBPR SanFrancisco n_train= 10000 seed=0 fit     49.1s
+[fig7] CA-PDBPR SanFrancisco n_train= 20000 seed=0 fit     81.4s
+[fig7] CA-PDBPR SanFrancisco n_train= 40000 seed=0 fit    152.3s
+[fig7] CA-PDBPR SanFrancisco n_train= 60000 seed=0 fit    274.9s
+[fig7] CA-PDBPR SanFrancisco n_train= 80000 seed=0 fit    365.6s
+[fig7] CA-PDBPR SanFrancisco n_train= 93393 seed=0 fit    446.5s
+saved /mnt/alrz/poi/results/fig7_training_time.json
